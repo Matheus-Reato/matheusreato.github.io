@@ -1,0 +1,241 @@
+Sim. Para manter exatamente a proposta de um currículo tradicional, eu faria um único `index.html` com CSS embutido, simulando uma folha A4 centralizada, preservando a mesma ordem e conteúdo do PDF.
+
+Exemplo de estrutura:
+
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Matheus Gotardo Reato - Currículo</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#ececec;
+    font-family:Arial, Helvetica, sans-serif;
+    padding:40px 20px;
+}
+
+.page{
+    max-width:900px;
+    margin:auto;
+    background:white;
+    padding:50px 60px;
+    box-shadow:0 0 15px rgba(0,0,0,.1);
+}
+
+h1{
+    text-align:center;
+    font-size:32px;
+}
+
+.cargo{
+    text-align:center;
+    margin-top:5px;
+    font-size:18px;
+}
+
+.contato{
+    text-align:center;
+    margin-top:10px;
+    font-size:14px;
+}
+
+section{
+    margin-top:25px;
+}
+
+h2{
+    font-size:18px;
+    border-bottom:2px solid #000;
+    padding-bottom:5px;
+    margin-bottom:10px;
+}
+
+ul{
+    padding-left:20px;
+}
+
+.job{
+    margin-bottom:20px;
+}
+
+.job-header{
+    display:flex;
+    justify-content:space-between;
+    font-weight:bold;
+}
+
+.tech{
+    margin-top:5px;
+    font-style:italic;
+}
+
+@media(max-width:768px){
+
+    .page{
+        padding:25px;
+    }
+
+    .job-header{
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="page">
+
+<h1>Matheus Gotardo Reato</h1>
+
+<div class="cargo">
+Desenvolvedor Python
+</div>
+
+<div class="contato">
+Erechim, Rio Grande do Sul, Brasil |
++55 54 98432-3330 |
+matheusreato12@hotmail.com
+<br>
+LinkedIn: linkedin.com/in/matheusreato |
+GitHub: github.com/Matheus-Reato
+</div>
+
+<section>
+<h2>Resumo</h2>
+
+<p>
+Desenvolvedor Python com experiência em produção, responsável por um sistema
+de análise de contratos com IA que aumentou em 60% a produtividade do setor
+jurídico da Inovamed Hospitalar. Trabalho com Flask, PostgreSQL e OracleDB
+no desenvolvimento de APIs REST, automação de processos e integração de
+sistemas.
+</p>
+
+</section>
+
+<section>
+
+<h2>Skills</h2>
+
+<p>
+<strong>Proficiente:</strong>
+Python, Flask, Django, Java, Spring Boot, API,
+Microsserviços, AWS, SQL, NoSQL, Docker, Git
+</p>
+
+<p>
+<strong>Intermediário:</strong>
+RabbitMQ, JavaScript, Selenium
+</p>
+
+<p>
+<strong>Iniciante:</strong>
+React
+</p>
+
+</section>
+
+<section>
+
+<h2>Experiência Profissional</h2>
+
+<div class="job">
+
+<div class="job-header">
+<span>Desenvolvedor Python - Inovamed Hospitalar</span>
+<span>06/2025 - Atual</span>
+</div>
+
+<ul>
+<li>Software de análise de contratos com Google Gemini API.</li>
+<li>Aumento de 60% da produtividade do setor jurídico.</li>
+<li>Assinatura digital com validade jurídica.</li>
+<li>Desenvolvimento de APIs REST.</li>
+<li>Automação de processos com Selenium.</li>
+</ul>
+
+<div class="tech">
+Python, Flask, Selenium, OracleDB, PostgreSQL,
+SQLAlchemy, HTML, CSS, JavaScript, Gemini API
+</div>
+
+</div>
+
+<div class="job">
+
+<div class="job-header">
+<span>Estagiário Java Spring Boot - Compass UOL</span>
+<span>08/2024 - 03/2025</span>
+</div>
+
+<ul>
+<li>Arquitetura baseada em microsserviços.</li>
+<li>Integração com RabbitMQ.</li>
+<li>Deploy na AWS.</li>
+<li>Testes unitários e de integração.</li>
+<li>Documentação com Swagger.</li>
+</ul>
+
+<div class="tech">
+Java, Spring Boot, Docker, AWS, RabbitMQ,
+SQL, NoSQL, Git, GitHub
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Educação</h2>
+
+<p>
+<strong>Bacharelado em Ciência da Computação</strong><br>
+URI Erechim<br>
+08/2021 - 07/2025
+</p>
+
+</section>
+
+<section>
+
+<h2>Certificados</h2>
+
+<ul>
+<li>AWS Certified Cloud Practitioner (02/2025)</li>
+<li>Curso de Inglês - Kumon</li>
+<li>Curso de Matemática - Kumon</li>
+<li>Curso de Português - Kumon</li>
+</ul>
+
+</section>
+
+<section>
+
+<h2>Idiomas</h2>
+
+<ul>
+<li>Português - Nativo</li>
+<li>Inglês - Avançado</li>
+</ul>
+
+</section>
+
+</div>
+
+</body>
+</html>
+```
+
+Esse formato fica praticamente como um PDF aberto no navegador: folha branca centralizada, tipografia simples, sem animações, sem portfólio, exatamente com cara de currículo tradicional. Depois você só coloca esse arquivo como `index.html` no GitHub Pages.
